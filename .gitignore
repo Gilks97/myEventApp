@@ -1,0 +1,20 @@
+# Dependency directories
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# Linux/System files
+.DS_Store
+Thumbs.db
+*.log
+
+# TypeScript
+*.tsbuildinfo
+
+# IDEs
+.vscode/
+.idea/

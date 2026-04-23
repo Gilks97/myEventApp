@@ -1,0 +1,13 @@
+{
+  "name": "myeventapp",
+  "version": "1.0.0",
+  "private": true, 
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "db:migrate": "npm run migrate:latest --workspace=backend",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:frontend": "npm run dev --workspace=frontend"
+  }
+}
